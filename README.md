@@ -1,3 +1,22 @@
+# Knowing Code
+ComponentList
+ Kboard.js
+ Kcolumn.js
+ TaskCard.js
+ 
+
+ Modal.js
+ modal for edit and add task
+
+ useKanban.js
+ CustomizedHooks for simplifying and accessing the activityData
+
+ ValidateData.js
+ Validates the data fetched from localStorage for any invalid types
+
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).

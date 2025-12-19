@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { normalizeData } from "../utils/normalizeData";
+import { ValidateData } from "../ValidateData";
 
 
 //data structure
@@ -20,7 +20,7 @@ export const useKanban = () => {
     // checking data in localStorage ,getting it and formatting the rowdata thru normalize componant and setting it in "data"
   const [data, setData] = useState(() => {
     const saved = localStorage.getItem("kanban-data");
-    return saved ? normalizeData(JSON.parse(saved)) : initialData;
+    return saved ? ValidateData(JSON.parse(saved)) : initialData;
   });
 
 //  This is for checking the selected tasks for edit/delete

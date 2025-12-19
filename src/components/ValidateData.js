@@ -1,4 +1,4 @@
-export const normalizeData = (data) => {
+export const ValidateData = (data) => {
   const now = new Date().toISOString();
 
   const normalize = (tasks = []) =>
