@@ -1,8 +1,26 @@
+
+# Knowing the App
+Kanban Task Management board 
+3 columns with 
+TODO- add,edit,delete the task and move it to progress
+Progress- move the code to Todo or Done
+Done- move the code to Progress
+
+checkboxes for the task inside the Todo for editing and deleting the tasks
+DELETE- multiple tasks can be deleted
+EDIT- single task can be edited at a time
+
 # Knowing Code
 ComponentList
  Kboard.js
+ This is the initial stage to combine all the componants ,initialData, statemanagement for tasks using customstate
+
+
  Kcolumn.js
+ Redirects the each task to taskcard componant
+
  TaskCard.js
+ Separates UI from logic and creating small reusable componants 
  
 
  Modal.js
